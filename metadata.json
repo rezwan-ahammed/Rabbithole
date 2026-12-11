@@ -1,0 +1,6 @@
+{
+  "name": "Rabbithole Stream",
+  "description": "Live cricket broadcasting, series highlights, and HLS stream loader built on Rabbithole Prime catalog and stream endpoints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
